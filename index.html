@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Queria um beijinho seu 💋</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Estado inicial: Envelope -->
+    <div id="envelope-container" class="envelope-container">
+        <div id="envelope" class="envelope">
+            <div class="envelope-emoji">💌</div>
+            <p class="envelope-text">Uma cartinha para você</p>
+        </div>
+    </div>
+
+    <!-- Estado da carta aberta -->
+    <div id="letter-container" class="letter-container hidden">
+        <div class="letter-box">
+            <h1 class="letter-title">Queria um beijinho seu 💋</h1>
+            
+            <div class="cat-emoji">
+                <span class="cat-face">(=^.^=)</span>
+            </div>
+            
+            <div class="buttons-container">
+                <button id="yes-btn" class="btn yes-btn">SIM</button>
+                <button id="no-btn" class="btn no-btn">NÃO</button>
+            </div>
+            
+            <div id="final-message" class="final-message hidden">
+                <div class="main-message">Hehe sabia 😌💋</div>
+                <div class="sub-message">Agora você me deve um beijo.</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Container para corações animados -->
+    <div id="hearts-container" class="hearts-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
